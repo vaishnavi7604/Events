@@ -1,0 +1,36 @@
+body {
+  margin: 20px;
+  background-color: #f7f7f7;
+}
+
+h1 {
+  color: rgb(3, 3, 3);
+  cursor: pointer;
+}
+
+p {
+  background-color: #e0f7fa;
+  padding: 10px;
+  cursor: pointer;
+}
+
+img {
+  width: 200px;
+}
+
+input, button {
+  margin: 10px 0;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+form {
+  background-color: #fff;
+  padding: 15px;
+  width: 300px;
+}
+
+#mousePos {
+  margin-top: 10px;
+  font-weight: bold;
+}
